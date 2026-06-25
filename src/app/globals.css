@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --font-display: 'Playfair Display';
+  --font-body: 'Inter';
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-white text-brand-dark font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-brand-gold text-brand-dark px-6 py-3 font-semibold text-sm tracking-wide uppercase transition-all duration-200 hover:bg-yellow-500 hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-brand-gold text-brand-gold px-6 py-3 font-semibold text-sm tracking-wide uppercase transition-all duration-200 hover:bg-brand-gold hover:text-brand-dark;
+  }
+
+  .section-label {
+    @apply text-brand-gold text-sm font-semibold tracking-[0.2em] uppercase mb-3;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-display font-bold text-brand-dark leading-tight;
+  }
+
+  .section-title-light {
+    @apply text-3xl md:text-4xl font-display font-bold text-white leading-tight;
+  }
+
+  .card {
+    @apply bg-white shadow-md hover:shadow-xl transition-shadow duration-300;
+  }
+
+  .gold-divider {
+    @apply w-16 h-1 bg-brand-gold my-4;
+  }
+}
